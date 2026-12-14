@@ -111,6 +111,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0921-spiral-matrix-iii](https://github.com/Prathamesh-chougale-17/Leetcode-solutions/tree/master/0921-spiral-matrix-iii) |
 | [0931-minimum-falling-path-sum](https://github.com/Prathamesh-chougale-17/Leetcode-solutions/tree/master/0931-minimum-falling-path-sum) |
 | [0948-sort-an-array](https://github.com/Prathamesh-chougale-17/Leetcode-solutions/tree/master/0948-sort-an-array) |
+| [0956-tallest-billboard](https://github.com/Prathamesh-chougale-17/Leetcode-solutions/tree/master/0956-tallest-billboard) |
 | [0967-minimum-falling-path-sum](https://github.com/Prathamesh-chougale-17/Leetcode-solutions/tree/master/0967-minimum-falling-path-sum) |
 | [0973-k-closest-points-to-origin](https://github.com/Prathamesh-chougale-17/Leetcode-solutions/tree/master/0973-k-closest-points-to-origin) |
 | [0977-squares-of-a-sorted-array](https://github.com/Prathamesh-chougale-17/Leetcode-solutions/tree/master/0977-squares-of-a-sorted-array) |
@@ -662,6 +663,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0746-min-cost-climbing-stairs](https://github.com/Prathamesh-chougale-17/Leetcode-solutions/tree/master/0746-min-cost-climbing-stairs) |
 | [0879-profitable-schemes](https://github.com/Prathamesh-chougale-17/Leetcode-solutions/tree/master/0879-profitable-schemes) |
 | [0931-minimum-falling-path-sum](https://github.com/Prathamesh-chougale-17/Leetcode-solutions/tree/master/0931-minimum-falling-path-sum) |
+| [0956-tallest-billboard](https://github.com/Prathamesh-chougale-17/Leetcode-solutions/tree/master/0956-tallest-billboard) |
 | [0967-minimum-falling-path-sum](https://github.com/Prathamesh-chougale-17/Leetcode-solutions/tree/master/0967-minimum-falling-path-sum) |
 | [1048-longest-string-chain](https://github.com/Prathamesh-chougale-17/Leetcode-solutions/tree/master/1048-longest-string-chain) |
 | [1049-last-stone-weight-ii](https://github.com/Prathamesh-chougale-17/Leetcode-solutions/tree/master/1049-last-stone-weight-ii) |
@@ -1306,6 +1308,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0416-partition-equal-subset-sum](https://github.com/Prathamesh-chougale-17/Leetcode-solutions/tree/master/0416-partition-equal-subset-sum) |
 | [0494-target-sum](https://github.com/Prathamesh-chougale-17/Leetcode-solutions/tree/master/0494-target-sum) |
 | [0879-profitable-schemes](https://github.com/Prathamesh-chougale-17/Leetcode-solutions/tree/master/0879-profitable-schemes) |
+| [0956-tallest-billboard](https://github.com/Prathamesh-chougale-17/Leetcode-solutions/tree/master/0956-tallest-billboard) |
 | [1049-last-stone-weight-ii](https://github.com/Prathamesh-chougale-17/Leetcode-solutions/tree/master/1049-last-stone-weight-ii) |
 ## Complete Knapsack
 |  |
@@ -1318,6 +1321,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0416-partition-equal-subset-sum](https://github.com/Prathamesh-chougale-17/Leetcode-solutions/tree/master/0416-partition-equal-subset-sum) |
 | [0494-target-sum](https://github.com/Prathamesh-chougale-17/Leetcode-solutions/tree/master/0494-target-sum) |
 | [0879-profitable-schemes](https://github.com/Prathamesh-chougale-17/Leetcode-solutions/tree/master/0879-profitable-schemes) |
+| [0956-tallest-billboard](https://github.com/Prathamesh-chougale-17/Leetcode-solutions/tree/master/0956-tallest-billboard) |
 | [1049-last-stone-weight-ii](https://github.com/Prathamesh-chougale-17/Leetcode-solutions/tree/master/1049-last-stone-weight-ii) |
 ## Longest Increasing Subsequence
 |  |
@@ -1329,4 +1333,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0583-delete-operation-for-two-strings](https://github.com/Prathamesh-chougale-17/Leetcode-solutions/tree/master/0583-delete-operation-for-two-strings) |
 | [1143-longest-common-subsequence](https://github.com/Prathamesh-chougale-17/Leetcode-solutions/tree/master/1143-longest-common-subsequence) |
+## Meet in the Middle
+|  |
+| ------- |
+| [0956-tallest-billboard](https://github.com/Prathamesh-chougale-17/Leetcode-solutions/tree/master/0956-tallest-billboard) |
 <!---LeetCode Topics End-->
