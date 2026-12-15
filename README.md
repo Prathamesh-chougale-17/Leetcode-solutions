@@ -1254,6 +1254,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0176-second-highest-salary](https://github.com/Prathamesh-chougale-17/Leetcode-solutions/tree/master/0176-second-highest-salary) |
+| [0184-department-highest-salary](https://github.com/Prathamesh-chougale-17/Leetcode-solutions/tree/master/0184-department-highest-salary) |
 | [0511-game-play-analysis-i](https://github.com/Prathamesh-chougale-17/Leetcode-solutions/tree/master/0511-game-play-analysis-i) |
 | [0586-customer-placing-the-largest-number-of-orders](https://github.com/Prathamesh-chougale-17/Leetcode-solutions/tree/master/0586-customer-placing-the-largest-number-of-orders) |
 | [0619-biggest-single-number](https://github.com/Prathamesh-chougale-17/Leetcode-solutions/tree/master/0619-biggest-single-number) |
