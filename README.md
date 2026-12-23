@@ -826,6 +826,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0684-redundant-connection](https://github.com/Prathamesh-chougale-17/Leetcode-solutions/tree/master/0684-redundant-connection) |
 | [0733-flood-fill](https://github.com/Prathamesh-chougale-17/Leetcode-solutions/tree/master/0733-flood-fill) |
 | [0752-open-the-lock](https://github.com/Prathamesh-chougale-17/Leetcode-solutions/tree/master/0752-open-the-lock) |
+| [0785-is-graph-bipartite](https://github.com/Prathamesh-chougale-17/Leetcode-solutions/tree/master/0785-is-graph-bipartite) |
 | [0841-keys-and-rooms](https://github.com/Prathamesh-chougale-17/Leetcode-solutions/tree/master/0841-keys-and-rooms) |
 | [0994-rotting-oranges](https://github.com/Prathamesh-chougale-17/Leetcode-solutions/tree/master/0994-rotting-oranges) |
 | [0999-regions-cut-by-slashes](https://github.com/Prathamesh-chougale-17/Leetcode-solutions/tree/master/0999-regions-cut-by-slashes) |
@@ -1034,6 +1035,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0684-redundant-connection](https://github.com/Prathamesh-chougale-17/Leetcode-solutions/tree/master/0684-redundant-connection) |
 | [0733-flood-fill](https://github.com/Prathamesh-chougale-17/Leetcode-solutions/tree/master/0733-flood-fill) |
 | [0776-n-ary-tree-postorder-traversal](https://github.com/Prathamesh-chougale-17/Leetcode-solutions/tree/master/0776-n-ary-tree-postorder-traversal) |
+| [0785-is-graph-bipartite](https://github.com/Prathamesh-chougale-17/Leetcode-solutions/tree/master/0785-is-graph-bipartite) |
 | [0841-keys-and-rooms](https://github.com/Prathamesh-chougale-17/Leetcode-solutions/tree/master/0841-keys-and-rooms) |
 | [0938-range-sum-of-bst](https://github.com/Prathamesh-chougale-17/Leetcode-solutions/tree/master/0938-range-sum-of-bst) |
 | [0984-most-stones-removed-with-same-row-or-column](https://github.com/Prathamesh-chougale-17/Leetcode-solutions/tree/master/0984-most-stones-removed-with-same-row-or-column) |
@@ -1335,6 +1337,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0207-course-schedule](https://github.com/Prathamesh-chougale-17/Leetcode-solutions/tree/master/0207-course-schedule) |
 | [0547-number-of-provinces](https://github.com/Prathamesh-chougale-17/Leetcode-solutions/tree/master/0547-number-of-provinces) |
 | [0684-redundant-connection](https://github.com/Prathamesh-chougale-17/Leetcode-solutions/tree/master/0684-redundant-connection) |
+| [0785-is-graph-bipartite](https://github.com/Prathamesh-chougale-17/Leetcode-solutions/tree/master/0785-is-graph-bipartite) |
 | [0841-keys-and-rooms](https://github.com/Prathamesh-chougale-17/Leetcode-solutions/tree/master/0841-keys-and-rooms) |
 | [0997-find-the-town-judge](https://github.com/Prathamesh-chougale-17/Leetcode-solutions/tree/master/0997-find-the-town-judge) |
 | [1319-number-of-operations-to-make-network-connected](https://github.com/Prathamesh-chougale-17/Leetcode-solutions/tree/master/1319-number-of-operations-to-make-network-connected) |
@@ -1354,6 +1357,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0130-surrounded-regions](https://github.com/Prathamesh-chougale-17/Leetcode-solutions/tree/master/0130-surrounded-regions) |
 | [0547-number-of-provinces](https://github.com/Prathamesh-chougale-17/Leetcode-solutions/tree/master/0547-number-of-provinces) |
 | [0684-redundant-connection](https://github.com/Prathamesh-chougale-17/Leetcode-solutions/tree/master/0684-redundant-connection) |
+| [0785-is-graph-bipartite](https://github.com/Prathamesh-chougale-17/Leetcode-solutions/tree/master/0785-is-graph-bipartite) |
 | [1020-number-of-enclaves](https://github.com/Prathamesh-chougale-17/Leetcode-solutions/tree/master/1020-number-of-enclaves) |
 | [1254-number-of-closed-islands](https://github.com/Prathamesh-chougale-17/Leetcode-solutions/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/Prathamesh-chougale-17/Leetcode-solutions/tree/master/1267-count-servers-that-communicate) |
@@ -1411,4 +1415,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0752-open-the-lock](https://github.com/Prathamesh-chougale-17/Leetcode-solutions/tree/master/0752-open-the-lock) |
+## Graph Coloring
+|  |
+| ------- |
+| [0785-is-graph-bipartite](https://github.com/Prathamesh-chougale-17/Leetcode-solutions/tree/master/0785-is-graph-bipartite) |
+## Bipartite Graph
+|  |
+| ------- |
+| [0785-is-graph-bipartite](https://github.com/Prathamesh-chougale-17/Leetcode-solutions/tree/master/0785-is-graph-bipartite) |
 <!---LeetCode Topics End-->
