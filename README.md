@@ -181,6 +181,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2006-find-the-student-that-will-replace-the-chalk](https://github.com/Prathamesh-chougale-17/Leetcode-solutions/tree/master/2006-find-the-student-that-will-replace-the-chalk) |
 | [2035-count-sub-islands](https://github.com/Prathamesh-chougale-17/Leetcode-solutions/tree/master/2035-count-sub-islands) |
 | [2048-build-array-from-permutation](https://github.com/Prathamesh-chougale-17/Leetcode-solutions/tree/master/2048-build-array-from-permutation) |
+| [2050-parallel-courses-iii](https://github.com/Prathamesh-chougale-17/Leetcode-solutions/tree/master/2050-parallel-courses-iii) |
 | [2054-the-number-of-the-smallest-unoccupied-chair](https://github.com/Prathamesh-chougale-17/Leetcode-solutions/tree/master/2054-the-number-of-the-smallest-unoccupied-chair) |
 | [2067-maximum-number-of-points-with-cost](https://github.com/Prathamesh-chougale-17/Leetcode-solutions/tree/master/2067-maximum-number-of-points-with-cost) |
 | [2099-find-subsequence-of-length-k-with-the-largest-sum](https://github.com/Prathamesh-chougale-17/Leetcode-solutions/tree/master/2099-find-subsequence-of-length-k-with-the-largest-sum) |
@@ -697,6 +698,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1463-cherry-pickup-ii](https://github.com/Prathamesh-chougale-17/Leetcode-solutions/tree/master/1463-cherry-pickup-ii) |
 | [1511-count-number-of-teams](https://github.com/Prathamesh-chougale-17/Leetcode-solutions/tree/master/1511-count-number-of-teams) |
 | [1756-minimum-deletions-to-make-string-balanced](https://github.com/Prathamesh-chougale-17/Leetcode-solutions/tree/master/1756-minimum-deletions-to-make-string-balanced) |
+| [2050-parallel-courses-iii](https://github.com/Prathamesh-chougale-17/Leetcode-solutions/tree/master/2050-parallel-courses-iii) |
 | [2067-maximum-number-of-points-with-cost](https://github.com/Prathamesh-chougale-17/Leetcode-solutions/tree/master/2067-maximum-number-of-points-with-cost) |
 | [2266-count-number-of-texts](https://github.com/Prathamesh-chougale-17/Leetcode-solutions/tree/master/2266-count-number-of-texts) |
 | [2755-extra-characters-in-a-string](https://github.com/Prathamesh-chougale-17/Leetcode-solutions/tree/master/2755-extra-characters-in-a-string) |
@@ -1354,6 +1356,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1319-number-of-operations-to-make-network-connected](https://github.com/Prathamesh-chougale-17/Leetcode-solutions/tree/master/1319-number-of-operations-to-make-network-connected) |
 | [1791-find-center-of-star-graph](https://github.com/Prathamesh-chougale-17/Leetcode-solutions/tree/master/1791-find-center-of-star-graph) |
 | [1971-find-if-path-exists-in-graph](https://github.com/Prathamesh-chougale-17/Leetcode-solutions/tree/master/1971-find-if-path-exists-in-graph) |
+| [2050-parallel-courses-iii](https://github.com/Prathamesh-chougale-17/Leetcode-solutions/tree/master/2050-parallel-courses-iii) |
 ## Euclidean Algorithm
 |  |
 | ------- |
@@ -1420,10 +1423,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0207-course-schedule](https://github.com/Prathamesh-chougale-17/Leetcode-solutions/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/Prathamesh-chougale-17/Leetcode-solutions/tree/master/0210-course-schedule-ii) |
+| [2050-parallel-courses-iii](https://github.com/Prathamesh-chougale-17/Leetcode-solutions/tree/master/2050-parallel-courses-iii) |
 ## Directed Acyclic Graph
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/Prathamesh-chougale-17/Leetcode-solutions/tree/master/0207-course-schedule) |
+| [2050-parallel-courses-iii](https://github.com/Prathamesh-chougale-17/Leetcode-solutions/tree/master/2050-parallel-courses-iii) |
 ## Bidirectional Search
 |  |
 | ------- |
